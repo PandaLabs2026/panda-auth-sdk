@@ -18,7 +18,7 @@ Web, MAUI, desktop and Blazor wrappers/samples will follow actual needs. Protoco
 
 ## Build
 
-Use the .NET SDK selected by [global.json](global.json) (10.0.404, exact stable SDK). This repository can be built without the private PandaAuth coordination repository; clone the public Share repository beside it:
+Use the .NET SDK selected by [global.json](global.json) (10.0.405, exact stable SDK). This repository can be built without the private PandaAuth coordination repository; clone the public Share repository beside it:
 
 ```bash
 git clone https://github.com/PandaLabs2026/panda-auth-sdk.git
